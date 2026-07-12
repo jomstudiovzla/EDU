@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title %}{{ title }} · {% endif %}jocedu — Memorial Collage</title>
+  <meta name="description" content="{{ description or 'Memorial creativo de José Eduardo Olivar (jocedu)' }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Archivo+Black&family=Archivo:ital,wght@0,400;0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="layout-{{ page_type or 'page' }} has-custom-cursor">
+  <!-- Puntero custom: círculo exterior + circunferencia interior flotante -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor-ring" id="cursor-ring"></div>
+    <div class="cursor-dot" id="cursor-dot"></div>
+  </div>
+
+  <div class="collage-bg" aria-hidden="true">
+    <span class="scrap scrap-a"></span>
+    <span class="scrap scrap-b"></span>
+    <span class="scrap scrap-c"></span>
+    <span class="scrap scrap-d"></span>
+    <span class="dot-field"></span>
+  </div>
+
+  <header class="site-header">
+    <div class="header-stamp">
+      <p class="eyebrow">★ MEMORIAL · PHOTO BOOK · CARACAS · ARCHIVO VISUAL ★</p>
+      <a class="brand" href="/">
+        <span class="brand-pop">JOCEDU</span>
+        <span class="brand-sub">José Eduardo Olivar</span>
+      </a>
+    </div>
+    <nav class="nav-stickers" aria-label="Secciones">
+      <a class="sticker s-yellow" href="/">Portada</a>
+      <a class="sticker s-pink" href="/01-biografia/">Bio</a>
+      <a class="sticker s-cyan" href="/02-identidad-visual/">Visual</a>
+      <a class="sticker s-cream" href="/10-colorblocklab/">ColorBlock</a>
+      <a class="sticker s-red" href="/03-proyectos/">Proyectos</a>
+      <a class="sticker s-lime" href="/04-realidad-aumentada/">AR</a>
+      <a class="sticker s-cream" href="/05-mensajes/">Legado</a>
+      <a class="sticker s-violet" href="/06-galeria/">★ Galería</a>
+      <a class="sticker s-hot" href="/07-interactivo/">✦ Live</a>
+      <a class="sticker s-yellow" href="/08-videos/">▶ Videos</a>
+      <a class="sticker s-pink" href="/09-instagram/">IG</a>
+    </nav>
+  </header>
+
+  <main class="site-main">
+    {{ content | safe }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-ticket">
+      <p class="footer-tagline">My world, my images.</p>
+      <p class="footer-meta">Collage digital · Realidad aumentada · Caracas · Archivo de memoria</p>
+      <p class="footer-links">
+        <a href="https://www.instagram.com/jocedu/" rel="noopener">Instagram @jocedu</a>
+        <span class="sep">✦</span>
+        <a href="https://www.behance.net/jocedu" rel="noopener">Behance</a>
+        <span class="sep">✦</span>
+        <a href="/06-galeria/">Galería completa</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" hidden>
+    <button type="button" class="lb-close" aria-label="Cerrar">×</button>
+    <button type="button" class="lb-prev" aria-label="Anterior">‹</button>
+    <button type="button" class="lb-next" aria-label="Siguiente">›</button>
+    <figure class="lb-figure">
+      <img src="" alt="">
+      <figcaption></figcaption>
+    </figure>
+  </div>
+
+  <script src="/assets/memorial.js" defer></script>
+</body>
+</html>

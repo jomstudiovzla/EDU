@@ -1,0 +1,56 @@
+# Metadatos del memorial (agnóstico al generador)
+site:
+  title: "El Legado Creativo de José Eduardo Olivar"
+  subtitle: "Memorial · Photo Book · Archivo visual"
+  description: >-
+    Memorial creativo y photo book de José Eduardo Olivar (jocedu):
+    collage digital, realidad aumentada y dirección creativa desde Caracas, Venezuela.
+  language: "es"
+  author: "Archivo memorial jocedu"
+  baseURL: "/"  # Cambia al publicar, ej. https://familia.example/memorial-jocedu/
+
+subject:
+  name: "José Eduardo Olivar"
+  also_known_as:
+    - "Edu Olivar"
+    - "Eduardo Olivar"
+    - "jocedu"
+  location: "Caracas, Venezuela"
+  roles:
+    - "Artista digital"
+    - "Director creativo"
+    - "Collage digital"
+    - "Realidad aumentada"
+  links:
+    instagram: "https://www.instagram.com/jocedu/"
+    behance: "https://www.behance.net/jocedu"
+
+content:
+  dir: "content"
+  default_layout: "page"
+  sort_by: "weight"
+
+assets:
+  images: "assets/images"
+  videos: "assets/videos"
+  qr: "assets/qr"
+
+navigation:
+  - title: "Portada"
+    path: "/"
+  - title: "Biografía"
+    path: "/01-biografia/"
+  - title: "Identidad visual"
+    path: "/02-identidad-visual/"
+  - title: "Proyectos"
+    path: "/03-proyectos/"
+  - title: "Realidad aumentada"
+    path: "/04-realidad-aumentada/"
+  - title: "Legado y recuerdos"
+    path: "/05-mensajes/"
+
+build:
+  # Ignorar checklists de producción
+  draft: false
+  exclude:
+    - "media-map.md"

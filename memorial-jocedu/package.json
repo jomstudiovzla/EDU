@@ -1,0 +1,21 @@
+{
+  "name": "memorial-jocedu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Memorial y photo book de José Eduardo Olivar (jocedu) — sitio estático Markdown",
+  "scripts": {
+    "dev": "eleventy --serve --port=8080",
+    "build": "eleventy",
+    "clean": "rm -rf _site dist"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0"
+  },
+  "keywords": [
+    "memorial",
+    "photo-book",
+    "jocedu",
+    "static-site",
+    "markdown"
+  ]
+}

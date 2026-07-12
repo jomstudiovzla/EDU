@@ -1,0 +1,41 @@
+{
+  "handle": "@colorblocklab",
+  "url": "https://www.instagram.com/colorblocklab/",
+  "followers": 89,
+  "following": 0,
+  "posts": 65,
+  "related": [
+    "@jocedu",
+    "Bloque de colores",
+    "Artivive",
+    "NFT Color block"
+  ],
+  "products": [
+    {
+      "name": "Taza Caracas 360",
+      "file": "taza-caracas-360.jpg"
+    },
+    {
+      "name": "Taza Caracas Art",
+      "file": "taza-caracas-art.jpg"
+    },
+    {
+      "name": "Taza Ciudad Zapata",
+      "file": "taza-ciudad-zapata.jpg"
+    },
+    {
+      "name": "Taza Día Caraqueño",
+      "file": "taza-dia-caraqueno.jpg"
+    },
+    {
+      "name": "Taza Venezuela",
+      "file": "taza-venezuela.jpg"
+    }
+  ],
+  "description": "Color Block Lab / Bloque de colores — marca y laboratorio creativo de Eduardo Olivar (jocedu): collage digital, productos (tazas/mugs), NFT y dirección creativa.",
+  "reel_sample": {
+    "id": "DT6-Lr6gALJ",
+    "caption": "",
+    "image": "cbl-reel-DT6-Lr6gALJ.jpg"
+  }
+}

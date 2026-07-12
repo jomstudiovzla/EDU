@@ -1,0 +1,206 @@
+[
+  {
+    "file": "caracat-reel.mp4",
+    "src": "/assets/videos/caracat-reel.mp4",
+    "poster": "/assets/images/behance-06-CARACAT.png",
+    "title": "CARACAT · serie",
+    "image": "behance-06-CARACAT.png"
+  },
+  {
+    "file": "caracat-detalle.mp4",
+    "src": "/assets/videos/caracat-detalle.mp4",
+    "poster": "/assets/images/proj-130759839-07.png",
+    "title": "CARACAT · detalle",
+    "image": "proj-130759839-07.png"
+  },
+  {
+    "file": "caracat-mural.mp4",
+    "src": "/assets/videos/caracat-mural.mp4",
+    "poster": "/assets/images/extra-130759839-15.png",
+    "title": "CARACAT · mural / gran formato",
+    "image": "extra-130759839-15.png"
+  },
+  {
+    "file": "vector-ccs-reel.mp4",
+    "src": "/assets/videos/vector-ccs-reel.mp4",
+    "poster": "/assets/images/behance-12-VECTOR-CCS.png",
+    "title": "VECTOR CCS",
+    "image": "behance-12-VECTOR-CCS.png"
+  },
+  {
+    "file": "vector-ccs-detalle.mp4",
+    "src": "/assets/videos/vector-ccs-detalle.mp4",
+    "poster": "/assets/images/proj-130745345-08.png",
+    "title": "VECTOR CCS · detalle",
+    "image": "proj-130745345-08.png"
+  },
+  {
+    "file": "vector-ccs-deep.mp4",
+    "src": "/assets/videos/vector-ccs-deep.mp4",
+    "poster": "/assets/images/extra-130745345-16.png",
+    "title": "VECTOR CCS · capa profunda",
+    "image": "extra-130745345-16.png"
+  },
+  {
+    "file": "power-animals-reel.mp4",
+    "src": "/assets/videos/power-animals-reel.mp4",
+    "poster": "/assets/images/behance-05-POWER-ANIMALS.png",
+    "title": "POWER ANIMALS",
+    "image": "behance-05-POWER-ANIMALS.png"
+  },
+  {
+    "file": "power-animals-01.mp4",
+    "src": "/assets/videos/power-animals-01.mp4",
+    "poster": "/assets/images/proj-130760339-05.png",
+    "title": "POWER ANIMALS · 01",
+    "image": "proj-130760339-05.png"
+  },
+  {
+    "file": "power-animals-02.mp4",
+    "src": "/assets/videos/power-animals-02.mp4",
+    "poster": "/assets/images/extra-130760339-09.png",
+    "title": "POWER ANIMALS · 02",
+    "image": "extra-130760339-09.png"
+  },
+  {
+    "file": "love-reel.mp4",
+    "src": "/assets/videos/love-reel.mp4",
+    "poster": "/assets/images/behance-10-LOVE.png",
+    "title": "LOVE",
+    "image": "behance-10-LOVE.png"
+  },
+  {
+    "file": "love-detalle.mp4",
+    "src": "/assets/videos/love-detalle.mp4",
+    "poster": "/assets/images/proj-130749787-05.png",
+    "title": "LOVE · detalle",
+    "image": "proj-130749787-05.png"
+  },
+  {
+    "file": "love-deep.mp4",
+    "src": "/assets/videos/love-deep.mp4",
+    "poster": "/assets/images/extra-130749787-17.png",
+    "title": "LOVE · capa",
+    "image": "extra-130749787-17.png"
+  },
+  {
+    "file": "la-arepa-reel.mp4",
+    "src": "/assets/videos/la-arepa-reel.mp4",
+    "poster": "/assets/images/behance-04-LA-AREPA.png",
+    "title": "LA AREPA",
+    "image": "behance-04-LA-AREPA.png"
+  },
+  {
+    "file": "la-arepa-detalle.mp4",
+    "src": "/assets/videos/la-arepa-detalle.mp4",
+    "poster": "/assets/images/extra-130760941-01.png",
+    "title": "LA AREPA · detalle",
+    "image": "extra-130760941-01.png"
+  },
+  {
+    "file": "nyc-0212-reel.mp4",
+    "src": "/assets/videos/nyc-0212-reel.mp4",
+    "poster": "/assets/images/behance-03-0212NYC.png",
+    "title": "0212NYC",
+    "image": "behance-03-0212NYC.png"
+  },
+  {
+    "file": "nyc-0212-detalle.mp4",
+    "src": "/assets/videos/nyc-0212-detalle.mp4",
+    "poster": "/assets/images/extra-130792053-08.png",
+    "title": "0212NYC · detalle",
+    "image": "extra-130792053-08.png"
+  },
+  {
+    "file": "rasputin-reel.mp4",
+    "src": "/assets/videos/rasputin-reel.mp4",
+    "poster": "/assets/images/behance-09-RASPUTIN.png",
+    "title": "RASPUTIN",
+    "image": "behance-09-RASPUTIN.png"
+  },
+  {
+    "file": "rasputin-detalle.mp4",
+    "src": "/assets/videos/rasputin-detalle.mp4",
+    "poster": "/assets/images/extra-130758293-09.png",
+    "title": "RASPUTIN · detalle",
+    "image": "extra-130758293-09.png"
+  },
+  {
+    "file": "la-voisin-reel.mp4",
+    "src": "/assets/videos/la-voisin-reel.mp4",
+    "poster": "/assets/images/behance-08-LA-VOISIN.png",
+    "title": "LA VOISIN",
+    "image": "behance-08-LA-VOISIN.png"
+  },
+  {
+    "file": "la-voisin-detalle.mp4",
+    "src": "/assets/videos/la-voisin-detalle.mp4",
+    "poster": "/assets/images/extra-130758671-08.png",
+    "title": "LA VOISIN · detalle",
+    "image": "extra-130758671-08.png"
+  },
+  {
+    "file": "rrss-reel.mp4",
+    "src": "/assets/videos/rrss-reel.mp4",
+    "poster": "/assets/images/behance-01-Creaci-n-de-Contenido-y-manejo-de-RRSS.png",
+    "title": "Contenido RRSS",
+    "image": "behance-01-Creaci-n-de-Contenido-y-manejo-de-RRSS.png"
+  },
+  {
+    "file": "rrss-detalle.mp4",
+    "src": "/assets/videos/rrss-detalle.mp4",
+    "poster": "/assets/images/extra-223592877-19.png",
+    "title": "RRSS · pieza",
+    "image": "extra-223592877-19.png"
+  },
+  {
+    "file": "spooktober-still-motion.mp4",
+    "src": "/assets/videos/spooktober-still-motion.mp4",
+    "poster": "/assets/images/spooktober-rosa-de-terror-ig.jpg",
+    "title": "Spooktober · La rosa de terror",
+    "image": "spooktober-rosa-de-terror-ig.jpg"
+  },
+  {
+    "file": "artivive-announce-motion.mp4",
+    "src": "/assets/videos/artivive-announce-motion.mp4",
+    "poster": "/assets/images/artivive-spooktober-announce.jpg",
+    "title": "Artivive anuncia a jocedu",
+    "image": "artivive-spooktober-announce.jpg"
+  },
+  {
+    "file": "bloque-colores-01.mp4",
+    "src": "/assets/videos/bloque-colores-01.mp4",
+    "poster": "/assets/images/bdc-blog-01.jpg",
+    "title": "Bloque de colores · 01",
+    "image": "bdc-blog-01.jpg"
+  },
+  {
+    "file": "bloque-colores-02.mp4",
+    "src": "/assets/videos/bloque-colores-02.mp4",
+    "poster": "/assets/images/bdc-blog-05.jpg",
+    "title": "Bloque de colores · 02",
+    "image": "bdc-blog-05.jpg"
+  },
+  {
+    "file": "bloque-colores-03.mp4",
+    "src": "/assets/videos/bloque-colores-03.mp4",
+    "poster": "/assets/images/bdc-blog-12.png",
+    "title": "Bloque de colores · 03",
+    "image": "bdc-blog-12.png"
+  },
+  {
+    "file": "retrato-motion.mp4",
+    "src": "/assets/videos/retrato-motion.mp4",
+    "poster": "/assets/images/retrato-jocedu.jpg",
+    "title": "Eduardo Olivar · retrato",
+    "image": "retrato-jocedu.jpg"
+  },
+  {
+    "file": null,
+    "src": "https://www-ccv.adobe.io/v1/player/ccv/N33c93o4R7P/embed?api_key=behance1&bgcolor=%23191919",
+    "poster": "/assets/images/behance-02-Experiencia-Inmersiva-Realidad-Aumentada.png",
+    "title": "Caminarte / Rockanino · Behance (original)",
+    "type": "embed",
+    "image": "behance-02-Experiencia-Inmersiva-Realidad-Aumentada.png"
+  }
+]

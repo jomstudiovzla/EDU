@@ -1,0 +1,64 @@
+# Configuración de ejemplo para Antigravity CLI u orquestadores similares.
+# Si tu versión de Antigravity usa otro schema (ag.config.ts, site.toml, etc.),
+# copia estos campos al formato nativo del CLI.
+
+name: memorial-jocedu
+title: El Legado Creativo de José Eduardo Olivar
+description: Photo book y memorial creativo de José Eduardo Olivar (jocedu)
+locale: es-VE
+
+source:
+  content: ./content
+  assets: ./assets
+  config: ./config.yaml
+
+output:
+  dir: ./dist
+  clean: true
+
+markdown:
+  frontmatter: true
+  extensions:
+    - gfm
+    - tables
+
+assets:
+  copy:
+    - from: ./assets
+      to: /assets
+
+# Layouts lógicos mapeados desde frontmatter `layout:`
+layouts:
+  portada: default
+  page: default
+  gallery: gallery
+  portfolio: portfolio
+  interactive: interactive
+  testimonials: testimonials
+
+# Orden de páginas (weight en frontmatter tiene prioridad si el CLI lo soporta)
+pages:
+  - content/_index.md
+  - content/01-biografia.md
+  - content/02-identidad-visual.md
+  - content/03-proyectos.md
+  - content/04-realidad-aumentada.md
+  - content/05-mensajes.md
+
+ignore:
+  - content/media-map.md
+  - "**/*.draft.md"
+
+# Variables globales inyectables en plantillas
+globals:
+  subject: "José Eduardo Olivar"
+  handle: "@jocedu"
+  instagram: "https://www.instagram.com/jocedu/"
+  behance: "https://www.behance.net/jocedu"
+  tagline: "My world, my images"
+
+# Comandos sugeridos (documentación; ejecuta según tu instalación)
+scripts:
+  dev: "antigravity dev"
+  build: "antigravity build"
+  preview: "antigravity preview"

@@ -1,0 +1,23 @@
+---
+layout: base.njk
+---
+<article class="page scrapbook {% if page_type %}page-{{ page_type }}{% endif %}">
+  {% if image %}
+  <figure class="hero polaroid tilt-left">
+    <div class="polaroid-inner">
+      <img src="{{ image }}" alt="{{ title }}" loading="eager"
+        onerror="this.closest('figure').classList.add('is-placeholder')">
+      <div class="polaroid-fallback" aria-hidden="true">
+        <span class="fallback-burst">★</span>
+        <span class="fallback-label">COLLAGE</span>
+        <span class="fallback-handle">@jocedu</span>
+      </div>
+    </div>
+    <figcaption class="tape-label">{{ title }}</figcaption>
+  </figure>
+  {% endif %}
+
+  <div class="content-panel torn-edge">
+    {{ content | safe }}
+  </div>
+</article>
